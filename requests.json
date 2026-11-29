@@ -2003,6 +2003,12 @@
       "requested_on": "2026-11-28T05:02:38.8991495Z",
       "status": "pending",
       "username": "zer0day"
+    },
+    {
+      "device_id": "3d9f6780-192b-49f6-85ff-3d18960c8f7b",
+      "requested_on": "2026-11-29T10:58:39.1587362Z",
+      "status": "pending",
+      "username": "yg"
     }
   ]
 }
