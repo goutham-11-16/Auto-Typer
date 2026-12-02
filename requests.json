@@ -2057,6 +2057,12 @@
       "requested_on": "2026-12-02T00:27:07.7406799Z",
       "status": "pending",
       "username": "1"
+    },
+    {
+      "device_id": "73b22bdd-c021-4286-8a17-c5d1731bddc6",
+      "requested_on": "2026-12-02T07:29:25.147872Z",
+      "status": "pending",
+      "username": "Pulsarics"
     }
   ]
 }
