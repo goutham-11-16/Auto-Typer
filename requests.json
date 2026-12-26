@@ -2339,6 +2339,12 @@
       "requested_on": "2026-12-25T21:02:13.7555999Z",
       "status": "pending",
       "username": "JYRXZNS"
+    },
+    {
+      "device_id": "f2f88e59-8cf4-47e9-a010-ea268c349737",
+      "requested_on": "2026-12-26T14:17:23.9199249Z",
+      "status": "pending",
+      "username": "Basic"
     }
   ]
 }
